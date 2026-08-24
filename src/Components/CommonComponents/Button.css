@@ -1,0 +1,14 @@
+.btn {
+  background-color: #f3bd1b;
+  color: rgb(0, 0, 0);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #f3bd1b;
+}

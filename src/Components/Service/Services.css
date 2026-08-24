@@ -1,0 +1,42 @@
+.services {
+  padding: 80px 60px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.services-title {
+  font-size: 36px;
+  margin-bottom: 50px;
+ 
+}
+
+.services-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.service-card {
+  width: 260px;
+}
+
+.service-card img {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.service-card a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}

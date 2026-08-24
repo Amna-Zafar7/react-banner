@@ -1,0 +1,36 @@
+.safety {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  
+}
+
+
+.safety-text h2 {
+     font-size: 20px;
+  font-weight:700 ;
+  width: 25rem;
+  color: #050302;
+  
+   
+}
+.safety-text {
+ margin-left: 80px;
+}
+
+.safety-text p {
+  margin-top: 20px;
+ width: 22rem;
+  color: #555;
+ 
+}
+
+.safety-image img {
+     width: 600px;
+    height: 600px;
+    object-fit: contain;
+    margin-left: 20px;
+     margin-right: 50px;
+    
+}

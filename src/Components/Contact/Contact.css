@@ -1,0 +1,29 @@
+.contact{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 60px;
+background:#fff;
+}
+
+.contact-left{
+max-width:350px;
+}
+
+.contact-left h2{
+margin-bottom:15px;
+}
+
+.contact-middle p{
+margin:10px 0;
+color:#555;
+}
+
+.contact-btn{
+background:#f5b400;
+border:none;
+padding:12px 30px;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+}
